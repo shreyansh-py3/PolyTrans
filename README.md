@@ -9,7 +9,7 @@
 Created by **Shreyansh Shrivas**
 
 GitHub:
-https://github.com/62vf
+https://github.com/shreyansh-py3
 
 </div>
 
@@ -155,7 +155,7 @@ https://shreyansh-shrivas.me
 
 GitHub:
 
-https://github.com/62vf
+https://github.com/shreyansh-py3
 
 
 # ⭐ Support
